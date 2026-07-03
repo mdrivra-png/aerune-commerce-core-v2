@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aerune by Manzo | Luxury Mountain Bags</title>
+  <meta name="description" content="Aerune by Manzo luxury mountain bags: Altitude Ridge, Sera Air, Atlas Alpine, and Traverse collections.">
+  <meta name="theme-color" content="#0f1110">
+  <meta property="og:title" content="Aerune by Manzo">
+  <meta property="og:description" content="Luxury mountain bags built for creators, travel, and long routes.">
+  <meta property="og:image" content="assets/images/altitude-campaign.jpg">
+  <link rel="icon" href="assets/aerune-mark.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <script src="catalog.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand-lockup" href="#/" aria-label="Aerune home">
+      <span class="brand-mark" aria-hidden="true">A</span>
+      <span>
+        <strong>Aerune</strong>
+        <small>by Manzo</small>
+      </span>
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#/collection/altitude">Altitude</a>
+      <a href="#/collection/sera">Sera</a>
+      <a href="#/collection/atlas">Atlas</a>
+      <a href="#/collection/traverse">Traverse</a>
+      <a href="#/admin">Studio</a>
+    </nav>
+
+    <button class="cart-button" type="button" data-action="open-cart" aria-label="Open cart">
+      <span>Cart</span>
+      <strong id="cartCount">0</strong>
+    </button>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <div>
+          <p class="eyebrow">Aerune cart</p>
+          <h2>Your order</h2>
+        </div>
+        <button class="icon-control" type="button" data-action="close-cart" aria-label="Close cart">x</button>
+      </div>
+      <div id="cartDrawerContent"></div>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

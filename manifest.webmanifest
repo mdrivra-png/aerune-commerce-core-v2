@@ -1,0 +1,15 @@
+{
+  "name": "Aerune by Manzo",
+  "short_name": "Aerune",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0f1110",
+  "theme_color": "#0f1110",
+  "icons": [
+    {
+      "src": "assets/aerune-mark.svg",
+      "sizes": "128x128",
+      "type": "image/svg+xml"
+    }
+  ]
+}
