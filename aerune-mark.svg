@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Aerune mark">
+  <rect width="128" height="128" rx="22" fill="#0f1110"/>
+  <path d="M22 86 50 34l14 27 15-27 28 52H92L79 58 66 86H52l-4-9-5 9H22Z" fill="#e9ddc8"/>
+  <path d="M38 94h52" stroke="#8b2d34" stroke-width="5" stroke-linecap="round"/>
+</svg>
